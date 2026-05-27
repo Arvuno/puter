@@ -236,7 +236,7 @@ export class WorkerDriver extends PuterDriver {
             }
         } else {
             if (!loaded.fsEntry?.sqlId)
-                throw new HttpError(400, `Invalid file recieved!`, {
+                throw new HttpError(400, `Invalid file received!`, {
                     legacyCode: 'bad_request',
                 });
             await this.stores.subdomain.create({

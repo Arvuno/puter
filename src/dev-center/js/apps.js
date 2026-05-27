@@ -1308,8 +1308,8 @@ async function saveEditedApp (mode) {
         currently_editing_app.metadata.preview_images = previewImages;
         applyPreviewImages(previewImages);
         trackOriginalValues(); // Update original values after save
-        toggleSaveButton(); //Disable Save Button after succesful save
-        toggleResetButton(); //DIsable Reset Button after succesful save
+        toggleSaveButton(); //Disable Save Button after successful save
+        toggleResetButton(); //Disable Reset Button after successful save
         if ( mode == 'edit-app-index-url' ) {
             $('#edit-app-error').hide();
             $('#edit-app-success').show();
